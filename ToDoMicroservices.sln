@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthService", "AuthService\AuthService.csproj", "{EA99157A-AF5F-4451-9ED7-F5BD3DFC130A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationService", "NotificationService\NotificationService.csproj", "{E7E35A09-8287-43BB-8ECC-EFBE6A8E05E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ListService", "ListService\ListService.csproj", "{2CFACF13-A5D1-4536-982B-110D1720D2F5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA99157A-AF5F-4451-9ED7-F5BD3DFC130A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA99157A-AF5F-4451-9ED7-F5BD3DFC130A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA99157A-AF5F-4451-9ED7-F5BD3DFC130A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA99157A-AF5F-4451-9ED7-F5BD3DFC130A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E7E35A09-8287-43BB-8ECC-EFBE6A8E05E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7E35A09-8287-43BB-8ECC-EFBE6A8E05E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7E35A09-8287-43BB-8ECC-EFBE6A8E05E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7E35A09-8287-43BB-8ECC-EFBE6A8E05E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CFACF13-A5D1-4536-982B-110D1720D2F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CFACF13-A5D1-4536-982B-110D1720D2F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CFACF13-A5D1-4536-982B-110D1720D2F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CFACF13-A5D1-4536-982B-110D1720D2F5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
