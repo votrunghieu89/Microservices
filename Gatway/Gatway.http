@@ -1,0 +1,6 @@
+@Gatway_HostAddress = http://localhost:5147
+
+GET {{Gatway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
